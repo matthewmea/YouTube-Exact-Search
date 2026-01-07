@@ -1,0 +1,118 @@
+body {
+  background-color: rgb(23, 20, 20);
+  color: white; /* optional: makes text readable */
+  font-family: 'Comfortaa', sans-serif;
+  /*this is like making all the stuff in the body aligned a certain way i guess it's kind of convention*/
+  display: flex;
+  justify-content: center;   /* horizontal centering */
+  align-items: flex-start;   /* align items at top */
+  min-height: 100vh;
+  margin-top: 150px;      /* push content down a bit from top */
+}
+
+img.logo {
+  height: 1em;
+  width: auto;
+}
+
+/* this is the search bar division that i can style all at once*/
+.search-bar {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+}
+
+.search-bar input[type="text"] {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  width: 250px;
+}
+
+.bar-and-text {
+  display: flex;
+  flex-direction: column; /* stack items vertically */
+  justify-content: center; /* center vertically inside container */
+  align-items: center;     /* center horizontally */
+}
+
+.bar-and-text p {
+  font-size: 50px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+#results {
+  margin-top: 50px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* moifying the result UI below */
+
+.video-result {
+  display: flex; /* Makes children lay out in a row instead of stacked */
+  flex-direction: row; /* Explicitly left-to-right layout */
+  gap: 15px; /* Adds space between children (e.g. between thumbnail and text) */
+
+  background-color: #181818; /* ← THIS is what gives the "blackish" box! */
+  padding: 10px; /* Adds space inside the box, between content and edge */
+  margin: 15px 0; /* Adds vertical space between this and other elements */
+  border-radius: 10px; /* Rounds the corners of the box */
+  width: 600px; /* Fixed width to control layout */
+}
+
+
+.video-thumbnail {
+  width: 168px;
+  height: 94px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.video-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.video-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.video-title:hover {
+  text-decoration: underline;
+}
+
+.video-channel,
+.video-length {
+  font-size: 14px;
+  color: #aaa;
+  margin: 2px 0;
+}
+
+.logo {
+  height: 45px;
+  vertical-align: middle;
+  margin-right: 0.3em;
+}
+
+/*Load More button*/
+#loadMore {
+  background-color: #181818; /* ← THIS is what gives the "blackish" box! */
+  padding: 10px; /* Adds space inside the box, between content and edge */
+  margin: 15px 0; /* Adds vertical space between this and other elements */
+  border-radius: 10px; /* Rounds the corners of the box */
+  width: 100px; /* Fixed width to control layout */
+}
